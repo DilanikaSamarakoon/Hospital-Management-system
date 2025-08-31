@@ -1,0 +1,7 @@
+# Visual Studio temporary files
+.vs/
+
+# Other common temporary files to ignore
+bin/
+obj/
+*.suo
